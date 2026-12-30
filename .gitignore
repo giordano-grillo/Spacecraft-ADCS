@@ -1,0 +1,17 @@
+# Simulink cache, code generation and backups
+slprj/
+sccprj/
+codegen/
+*.slxc
+*.slx.r20*
+*.slx.original
+*.autosave
+
+# MATLAB autosave files
+*.asv
+*.m~
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
